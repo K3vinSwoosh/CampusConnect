@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1770815192289,
+    "studentId": 1770810633706,
+    "type": "Financial",
+    "description": "no money",
+    "status": "Resolved",
+    "createdAt": "2026-02-11T13:06:32.289Z"
+  },
+  {
+    "id": 1770815267776,
+    "studentId": 1770810633706,
+    "type": "Academic",
+    "description": "we are failing\n",
+    "status": "Pending",
+    "createdAt": "2026-02-11T13:07:47.776Z"
+  },
+  {
+    "id": 1770823487659,
+    "studentId": 1770815756851,
+    "type": "IT Support",
+    "description": "My PC is not working",
+    "status": "In Progress",
+    "createdAt": "2026-02-11T15:24:47.659Z"
+  },
+  {
+    "id": 1770832663582,
+    "studentId": 1770832628114,
+    "type": "Financial",
+    "description": "I owe R250 000.",
+    "status": "Resolved",
+    "createdAt": "2026-02-11T17:57:43.582Z"
+  },
+  {
+    "id": 1770902161953,
+    "studentId": 1770902045540,
+    "type": "IT Support",
+    "description": "I am having issues with my pc in  lab 10-120 soshanguve south campus",
+    "status": "Resolved",
+    "createdAt": "2026-02-12T13:16:01.953Z"
+  }
+]
